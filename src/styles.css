@@ -1,6 +1,6 @@
 :root {
     font-family: "Noto Sans Arabic", Tahoma, sans-serif;
-    font-size: 17px;
+    font-size: 16px;
     color: #211f21;
     background: #f3f2f1;
     font-synthesis: none;
@@ -89,13 +89,13 @@ button:disabled {
 }
 
 .app-brand strong {
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .app-brand small {
     margin-top: 2px;
     color: #d6c9cb;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 500;
 }
 
@@ -110,7 +110,7 @@ button:disabled {
     align-items: center;
     gap: 7px;
     color: #e4dfe0;
-    font-size: 15px;
+    font-size: 14.5px;
 }
 
 .save-indicator svg {
@@ -130,7 +130,7 @@ button:disabled {
     gap: 8px;
     border: 0;
     border-radius: 8px;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 700;
     transition: background .15s, transform .15s;
 }
@@ -184,19 +184,19 @@ button:disabled {
 .eyebrow {
     margin: 0 0 7px;
     color: #a1a19b;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 700;
 }
 
 .panel-heading h1 {
     margin: 0;
-    font-size: 26px;
+    font-size: 24.5px;
 }
 
 .panel-description {
     margin: 7px 0 0;
     color: #92938c;
-    font-size: 15px;
+    font-size: 14.5px;
     line-height: 1.7;
 }
 
@@ -218,13 +218,13 @@ button:disabled {
 
 .section-title h2 {
     margin: 0;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 700;
 }
 
 .section-number {
     color: #b7b7b0;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 700;
 }
 
@@ -235,7 +235,7 @@ button:disabled {
 .section-helper {
     margin: 6px 25px 12px 0;
     color: #999a94;
-    font-size: 14px;
+    font-size: 13.5px;
     line-height: 1.8;
 }
 
@@ -261,7 +261,7 @@ button:disabled {
     border-radius: 8px;
     background: #fafaf8;
     color: #85867f;
-    font-size: 12px;
+    font-size: 11.5px;
 }
 
 .logo-upload:hover {
@@ -294,13 +294,13 @@ button:disabled {
 }
 
 .logo-hint strong {
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 600;
 }
 
 .logo-hint span {
     color: #a0a19a;
-    font-size: 13px;
+    font-size: 12.5px;
 }
 
 .icon-button.crop-existing {
@@ -313,7 +313,7 @@ button:disabled {
     gap: 7px;
     margin-top: 13px;
     color: #50514c;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 600;
 }
 
@@ -327,7 +327,7 @@ button:disabled {
     outline: none;
     background: #fff;
     color: #333530;
-    font-size: 15px;
+    font-size: 14.5px;
     font-weight: 400;
     transition: border .15s, box-shadow .15s;
 }
@@ -405,14 +405,14 @@ button:disabled {
 }
 
 .color-field strong {
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 600;
 }
 
 .color-field small {
     margin-top: 2px;
     color: #aaa9a1;
-    font-size: 12px;
+    font-size: 11.5px;
 }
 
 .text-button {
@@ -423,7 +423,7 @@ button:disabled {
     border: 0;
     background: transparent;
     color: #71695d;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
 }
 
@@ -467,7 +467,7 @@ button:disabled {
     flex: 1;
     overflow: hidden;
     color: #464741;
-    font-size: 14px;
+    font-size: 13.5px;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
@@ -475,7 +475,7 @@ button:disabled {
 .category-count {
     min-width: 18px;
     color: #a1a19a;
-    font-size: 13px;
+    font-size: 12.5px;
     text-align: center;
 }
 
@@ -504,7 +504,7 @@ button:disabled {
 .empty-note {
     margin: 14px 0;
     color: #aaa9a2;
-    font-size: 14px;
+    font-size: 13.5px;
     line-height: 1.7;
 }
 
@@ -523,7 +523,7 @@ button:disabled {
 .product-group-label {
     margin: 0 0 4px;
     color: #a09f98;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
 }
 
@@ -567,14 +567,14 @@ button:disabled {
 
 .editor-product-copy strong {
     color: #41423c;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 600;
 }
 
 .editor-product-copy span {
     margin-top: 3px;
     color: #999991;
-    font-size: 13px;
+    font-size: 12.5px;
 }
 
 .editor-product-row .icon-button {
@@ -593,7 +593,7 @@ button:disabled {
     align-items: center;
     margin-top: 14px;
     color: #aaa9a2;
-    font-size: 13px;
+    font-size: 12.5px;
 }
 
 .privacy-note svg {
@@ -607,7 +607,7 @@ button:disabled {
     border-radius: 7px;
     background: #fffcf2;
     color: #8d7125;
-    font-size: 14px;
+    font-size: 13.5px;
     line-height: 1.6;
 }
 
@@ -620,7 +620,7 @@ button:disabled {
 .field-error {
     margin: 7px 0 0;
     color: #c24d47;
-    font-size: 14px;
+    font-size: 13.5px;
     line-height: 1.6;
 }
 
@@ -660,7 +660,7 @@ button:disabled {
     border-radius: 7px;
     background: #fff;
     color: #5e5557;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
 }
 
@@ -699,7 +699,7 @@ button:disabled {
     align-items: center;
     gap: 6px;
     color: #989991;
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 700;
 }
 
@@ -713,7 +713,7 @@ button:disabled {
 
 .preview-heading h2 {
     margin: 5px 0 0;
-    font-size: 21px;
+    font-size: 20px;
 }
 
 .preview-meta {
@@ -721,7 +721,7 @@ button:disabled {
     align-items: center;
     gap: 12px;
     color: #999a93;
-    font-size: 13px;
+    font-size: 12.5px;
 }
 
 .preview-meta span {
@@ -808,7 +808,7 @@ button:disabled {
     display: block;
     overflow: hidden;
     font-family: "Azahar Display", "Noto Sans Arabic", sans-serif;
-    font-size: clamp(14px, 1.55vw, 21px);
+    font-size: clamp(13.5px, 1.472vw, 20px);
     font-weight: 700;
     line-height: 1.5;
     text-shadow: 0 2px 0 #a40f21, 0 4px 0 #710817, 0 6px 8px rgba(0, 0, 0, .4);
@@ -820,7 +820,7 @@ button:disabled {
     display: block;
     margin-top: 5px;
     color: rgba(255, 255, 255, .82);
-    font-size: clamp(9px, .8vw, 11px);
+    font-size: clamp(8.5px, .76vw, 10.5px);
     font-weight: 500;
     line-height: 1.6;
 }
@@ -839,7 +839,7 @@ button:disabled {
     margin: 0;
     overflow: hidden;
     font-family: "Azahar Display", "Noto Sans Arabic", sans-serif;
-    font-size: clamp(19px, 2.8vw, 36px);
+    font-size: clamp(18px, 2.66vw, 34px);
     font-weight: 700;
     line-height: 1.5;
     text-align: center;
@@ -907,7 +907,7 @@ button:disabled {
     background: var(--accent);
     color: #fff;
     font-family: "Azahar Display", "Noto Sans Arabic", sans-serif;
-    font-size: clamp(12px, 1.25vw, 16px);
+    font-size: clamp(11.5px, 1.188vw, 15px);
     font-weight: 700;
     line-height: 1.7;
     text-align: center;
@@ -966,7 +966,7 @@ button:disabled {
     overflow: hidden;
     color: #fff;
     font-family: "Azahar Display", "Noto Sans Arabic", sans-serif;
-    font-size: clamp(11px, 1.05vw, 14px);
+    font-size: clamp(10.5px, 0.997vw, 13.5px);
     font-weight: 700;
     line-height: 1.7;
     text-shadow: 0 2px 0 rgba(123, 8, 24, .85);
@@ -976,7 +976,7 @@ button:disabled {
 .menu-product-info p {
     margin: 3px 0 0;
     color: #d0c4c6;
-    font-size: clamp(9px, .8vw, 11px);
+    font-size: clamp(8.5px, .76vw, 10.5px);
     line-height: 1.65;
 }
 
@@ -989,7 +989,7 @@ button:disabled {
     box-shadow: 0 3px 8px rgba(0, 0, 0, .16);
     color: #791528;
     direction: ltr;
-    font-size: clamp(11px, .95vw, 13px);
+    font-size: clamp(10.5px, .9025vw, 12.5px);
     font-weight: 700;
     line-height: 1.55;
     text-align: center;
@@ -999,7 +999,7 @@ button:disabled {
 .menu-empty-category {
     margin: 3px 2px 6px;
     color: #c8b9bc;
-    font-size: 11px;
+    font-size: 10.5px;
     text-align: center;
 }
 
@@ -1011,7 +1011,7 @@ button:disabled {
     border: 1px dashed rgba(255, 255, 255, .2);
     border-radius: 10px;
     color: #c8b9bc;
-    font-size: 11px;
+    font-size: 10.5px;
     line-height: 1.5;
     text-align: center;
 }
@@ -1057,7 +1057,7 @@ button:disabled {
 .footer-address strong {
     color: #fff;
     font-family: "Azahar Display", "Noto Sans Arabic", sans-serif;
-    font-size: clamp(10px, 1.2vw, 16px);
+    font-size: clamp(9.5px, 1.14vw, 15px);
     font-weight: 700;
     line-height: 1.55;
     text-shadow: 0 1px 0 rgba(0, 0, 0, .5);
@@ -1144,7 +1144,7 @@ button:disabled {
 
 .modal-header h2 {
     margin: 0;
-    font-size: 21px;
+    font-size: 20px;
 }
 
 .modal-close {
@@ -1154,13 +1154,13 @@ button:disabled {
 
 .modal-form .field-label {
     margin-top: 14px;
-    font-size: 15px;
+    font-size: 14.5px;
 }
 
 .modal-form .field-label input,
 .modal-form .field-label textarea,
 .modal-form .select-wrap select {
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .select-wrap {
@@ -1184,7 +1184,7 @@ button:disabled {
 .optional-label {
     margin-right: 4px;
     color: #aaa9a2;
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 400;
 }
 
@@ -1207,7 +1207,7 @@ button:disabled {
     top: 10px;
     left: 10px;
     color: #aaa9a2;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 500;
 }
 
@@ -1223,7 +1223,7 @@ button:disabled {
     border-radius: 7px;
     background: #fafaf8;
     color: #777871;
-    font-size: 14px;
+    font-size: 13.5px;
 }
 
 .product-image-upload:hover {
@@ -1243,7 +1243,7 @@ button:disabled {
     padding: 3px;
     background: rgba(23, 23, 25, .76);
     color: #fff;
-    font-size: 11px;
+    font-size: 10.5px;
     text-align: center;
 }
 
@@ -1267,7 +1267,7 @@ button:disabled {
     border-radius: 6px;
     background: #fffafa;
     color: #a7192c;
-    font-size: 11px;
+    font-size: 10.5px;
 }
 
 .product-image-controls .crop-existing:hover {
@@ -1291,7 +1291,7 @@ button:disabled {
 .crop-instruction {
     margin: 0 0 12px;
     color: #85838a;
-    font-size: 13px;
+    font-size: 12.5px;
     line-height: 1.8;
 }
 
@@ -1315,7 +1315,7 @@ button:disabled {
     gap: 8px;
     margin-top: 16px;
     color: #4b484c;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 600;
 }
 
@@ -1340,7 +1340,7 @@ button:disabled {
     justify-content: center;
     gap: 11px;
     color: #7b7c75;
-    font-size: 15px;
+    font-size: 14.5px;
 }
 
 .spin {
