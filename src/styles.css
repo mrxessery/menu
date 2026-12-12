@@ -1517,7 +1517,7 @@ button:disabled {
 @media print {
     @page {
         size: A4 landscape;
-        margin: 7mm;
+        margin: 0;
     }
     body {
         min-width: 0;
@@ -1544,14 +1544,48 @@ button:disabled {
         background: #fff;
     }
     .menu-paper {
-        width: 283mm;
+        display: flex;
+        flex-direction: column;
+        width: 297mm;
         height: auto;
+        min-height: 210mm;
         min-width: 0;
-        margin: 0 auto;
+        margin: 0;
         box-shadow: none;
+    }
+    .menu-columns {
+        flex: 1 0 auto;
+    }
+    .menu-category-empty,
+    .menu-column-placeholder {
+        display: none !important;
     }
     .menu-category,
     .menu-product {
         break-inside: avoid;
+    }
+    .menu-product {
+        direction: ltr;
+        grid-template-columns: auto minmax(0, 1fr) 62px;
+    }
+    .menu-product-image {
+        grid-column: 3;
+        grid-row: 1;
+    }
+    .menu-product-info {
+        grid-column: 2;
+        grid-row: 1;
+        direction: rtl;
+    }
+    .menu-product-price {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+    }
+    .menu-footer {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-top: auto;
+        overflow: visible;
     }
 }
