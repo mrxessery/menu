@@ -617,6 +617,16 @@ function App() {
             {saveState === "saving" ? <LoaderCircle size={15} className="spin" /> : <Check size={15} />}
             <span>{saveState === "saving" ? "جارٍ الحفظ…" : saveState === "error" ? "لم يتم الحفظ" : "تم حفظ التغييرات"}</span>
           </div>
+          <button
+            className="button button-secondary system-print-button"
+            type="button"
+            aria-label="طباعة القائمة من طابعة النظام"
+            onClick={() => window.print()}
+            disabled={exporting}
+          >
+            <Printer size={16} />
+            <span className="system-print-label">طباعة</span>
+          </button>
           <button className="button button-primary export-button" onClick={exportPdf} disabled={exporting}>
             {exporting ? <LoaderCircle size={16} className="spin" /> : <Printer size={16} />}
             {exporting ? "جارٍ تجهيز PDF…" : "تصدير PDF"}
