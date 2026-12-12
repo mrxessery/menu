@@ -255,7 +255,7 @@ function localizeSavedMenu(menu: StoredMenuData): MenuData {
   };
 }
 
-function createCroppedImage(source: string, area: Area, transparent: boolean): Promise<string> {
+function createCroppedImage(source: string, area: Area, format: "image/png" | "image/webp"): Promise<string> {
   return new Promise((resolve, reject) => {
     const image = new Image();
     image.onload = () => {
@@ -268,12 +268,8 @@ function createCroppedImage(source: string, area: Area, transparent: boolean): P
         reject(new Error("تعذّر تجهيز الصورة في هذا المتصفح."));
         return;
       }
-      if (!transparent) {
-        context.fillStyle = "#ffffff";
-        context.fillRect(0, 0, canvas.width, canvas.height);
-      }
       context.drawImage(image, area.x, area.y, area.width, area.height, 0, 0, canvas.width, canvas.height);
-      resolve(canvas.toDataURL(transparent ? "image/png" : "image/jpeg", 0.9));
+      resolve(canvas.toDataURL(format, format === "image/webp" ? 0.9 : undefined));
     };
     image.onerror = () => reject(new Error("تعذّر فتح الصورة المحددة."));
     image.src = source;
@@ -536,7 +532,7 @@ function App() {
   async function applyCrop() {
     if (!cropSource || !cropTarget || !cropArea.current) return;
     try {
-      const image = await createCroppedImage(cropSource, cropArea.current, cropTarget === "logo");
+      const image = await createCroppedImage(cropSource, cropArea.current, cropTarget === "logo" ? "image/png" : "image/webp");
       if (cropTarget === "logo") {
         updateMenu("logo", image);
       } else {
