@@ -339,8 +339,8 @@ function App() {
     function fitMenuToPrint() {
       const element = document.getElementById("menu-canvas");
       if (!element) return;
-      const pageWidth = (283 * 96) / 25.4;
-      const pageHeight = (196 * 96) / 25.4;
+      const pageWidth = (297 * 96) / 25.4;
+      const pageHeight = (210 * 96) / 25.4;
       const scale = Math.min(1, pageWidth / element.scrollWidth, pageHeight / element.scrollHeight);
       element.style.zoom = String(scale);
     }
@@ -850,26 +850,32 @@ function App() {
               <div className="menu-columns">
                 {(["left", "center", "right"] as const).map((column) => (
                   <div className={`menu-column menu-column-${column}`} key={column}>
-                    {groupedCategories[column].map((category) => (
-                      <section className="menu-category" key={category.id}>
-                        <h2 className="menu-category-heading"><span>{category.name}</span></h2>
-                        <div className="menu-category-items">
-                          {productForCategory(category.id).map((product) => (
-                            <article className="menu-product" key={product.id}>
-                              <div className="menu-product-image">
-                                {product.image ? <img src={product.image} alt="" /> : <Utensils size={25} strokeWidth={1.55} />}
-                              </div>
-                              <div className="menu-product-info">
-                                <h3>{product.name}</h3>
-                                {product.description && <p>{product.description}</p>}
-                              </div>
-                              <span className="menu-product-price">{formatPrice(product.price)}</span>
-                            </article>
-                          ))}
-                          {productForCategory(category.id).length === 0 && <p className="menu-empty-category">أضف صنفًا إلى هذا القسم</p>}
-                        </div>
-                      </section>
-                    ))}
+                    {groupedCategories[column].map((category) => {
+                      const products = productForCategory(category.id);
+                      return (
+                        <section
+                          className={`menu-category${products.length === 0 ? " menu-category-empty" : ""}`}
+                          key={category.id}
+                        >
+                          <h2 className="menu-category-heading"><span>{category.name}</span></h2>
+                          <div className="menu-category-items">
+                            {products.map((product) => (
+                              <article className="menu-product" key={product.id}>
+                                <div className="menu-product-image">
+                                  {product.image ? <img src={product.image} alt="" /> : <Utensils size={25} strokeWidth={1.55} />}
+                                </div>
+                                <div className="menu-product-info">
+                                  <h3>{product.name}</h3>
+                                  {product.description && <p>{product.description}</p>}
+                                </div>
+                                <span className="menu-product-price">{formatPrice(product.price)}</span>
+                              </article>
+                            ))}
+                            {products.length === 0 && <p className="menu-empty-category">أضف صنفًا إلى هذا القسم</p>}
+                          </div>
+                        </section>
+                      );
+                    })}
                     {groupedCategories[column].length === 0 && (
                       <div className="menu-column-placeholder">أضف قسمًا وضعه في هذا العمود.</div>
                     )}
